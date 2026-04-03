@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+#使用镜像站：https://hf-mirror.com
 """
 刘朝阳的聊天助手小羊小羊
 基于 Streamlit + Ollama 的聊天应用

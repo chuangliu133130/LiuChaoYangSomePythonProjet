@@ -7,6 +7,7 @@ import os
 import time
 
 # ======================================
+#使用镜像站：https://hf-mirror.com
 # 配置 streamlit run RealTimeFaceSwap.py --server.port 5000 --server.address 0.0.0.0
 # ======================================
 # 直接使用相对路径 (相对于运行目录)
