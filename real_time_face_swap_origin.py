@@ -6,7 +6,7 @@ import numpy as np
 # 配置（你只需要改这里）#使用镜像站：https://hf-mirror.com
 # ======================================
 SOURCE_IMG_PATH = "data/face.png"
-MODEL_PATH = "data/inswapper_128.onnx"               # 模型文件（放同目录）
+MODEL_PATH = "data/inswapper_128_int8.onnx"               # 模型文件（放同目录）
 # ======================================
 
 # 开关状态：True=换脸开启，False=显示原图
